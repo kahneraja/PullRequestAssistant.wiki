@@ -9,3 +9,7 @@ A slack bot that keeps an eye on your organizations github repositories and let'
 - Scala.
 - Play Framework.
 - Play akka scheduled workers.
+
+## Types of messages
+
+- ...
