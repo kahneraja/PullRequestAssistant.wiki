@@ -3,3 +3,8 @@
 - Play akka scheduled workers.
 - Postgres.
 - MongoDB.
+
+## Integrations
+
+- GitHub api
+- Slack api
