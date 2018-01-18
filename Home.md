@@ -1,1 +1,1 @@
-Welcome to the PullRequestAssistant wiki!
+A slack bot that keeps an eye on your organizations github repositories and let's you know if your pull requests.
