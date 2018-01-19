@@ -16,3 +16,10 @@ On a schedule I'll send the following sorts of direct messages.
 2. Setup application.conf variables to link your various github and slack api keys.
 3. Add mLabs mongodb
 4. Populate your member github_name -> slack_name usernames in mongo.
+
+# Stack
+
+- Scala + Play Framework + Play akka scheduled workers.
+- MongoDB.
+- GitHub api
+- Slack api
