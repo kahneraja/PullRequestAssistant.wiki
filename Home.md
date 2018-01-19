@@ -15,7 +15,7 @@ http://github.com/pr/123
 ```
 Hi Jenny,
 fyi, this one has now been idle for 2hrs.
-*Decouple A from B*
+*Refactor gateway XYZ*
 http://github.com/pr/123
 ```
 
