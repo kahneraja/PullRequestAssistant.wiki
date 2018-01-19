@@ -7,17 +7,20 @@ A slack bot that keeps an eye on your organization's GitHub pull requests.
 On a schedule I'll send the following sorts of direct messages.
 
 ```
+Hi Alex,
 @john's pr has now been idle for 2hrs.
 *Fix defect ABC* 
 http://github.com/pr/123
 ```
 ```
-fyi this one has now been idle for 2hrs.
+Hi Jenny,
+fyi, this one has now been idle for 2hrs.
 *Decouple A from B*
 http://github.com/pr/123
 ```
 
 ```
+Hi Tim,
 @john tagged you on a new pr.
 *Fix defect ABC*
 http://github.com/pr/123
