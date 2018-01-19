@@ -9,7 +9,7 @@ On a schedule I'll send the following sorts of direct messages.
 ```
 Hi Alex,
 @john's pr has now been idle for 2hrs.
-*Fix defect ABC* 
+*Hotfix ABC* 
 http://github.com/pr/123
 ```
 ```
@@ -22,7 +22,7 @@ http://github.com/pr/123
 ```
 Hi Tim,
 @john tagged you on a new pr.
-*Fix defect ABC*
+*Decouple service ABC and DEF.*
 http://github.com/pr/123
 ```
 
